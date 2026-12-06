@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @johnshafel
-- 👀 I’m interested in ...UI/UXDesign &Product Innovation
-- 🌱 I’m currently learning ... Power bi &Tablue(out of curiosity)
+- 👀 I’m Worked in ...UI/UXDesign & Product Innovation
+- 🌱 I’m currently Working as  ... Power Bi Developer
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...
 
